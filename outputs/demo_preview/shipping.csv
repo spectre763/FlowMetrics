@@ -1,0 +1,5 @@
+shipping_mode,orders,late_orders,late_pct,avg_days,avg_days_late
+First Class,3747,1535,40.97,1.63,2.49
+Second Class,4532,1376,30.36,2.05,2.49
+Same Day,1287,366,28.44,0.71,2.51
+Standard Class,13364,2753,20.6,3.71,2.49

@@ -1,0 +1,16 @@
+market,region,shipping_mode,orders,late_orders,late_pct,risk_rank
+Africa,North Africa,First Class,748,296,39.57,1
+Africa,North Africa,Second Class,910,271,29.78,2
+Africa,North Africa,Same Day,247,56,22.67,3
+Europe,Western Europe,First Class,748,282,37.7,1
+Europe,Western Europe,Second Class,916,270,29.48,2
+Europe,Western Europe,Same Day,263,75,28.52,3
+LATAM,South America,First Class,735,387,52.65,1
+LATAM,South America,Second Class,907,371,40.9,2
+LATAM,South America,Same Day,265,92,34.72,3
+Pacific Asia,South Asia,First Class,768,281,36.59,1
+Pacific Asia,South Asia,Same Day,264,82,31.06,2
+Pacific Asia,South Asia,Second Class,928,242,26.08,3
+USCA,US East,First Class,748,289,38.64,1
+USCA,US East,Second Class,871,222,25.49,2
+USCA,US East,Same Day,248,61,24.6,3

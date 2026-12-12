@@ -1,0 +1,2 @@
+source,engine,received,accepted,rejected,duplicate_review,accepted_orders,amount_mismatches,record_reconciled,order_amount_reconciled,market_amount_reconciled,partial_orders,conflicting_orders,missing_shipping_orders
+Synthetic demonstration dataset (not DataCo),Python / SQLite reference preview — Spark execution not verified,41543,41393,30,120,23968,0,True,True,True,16,0,0

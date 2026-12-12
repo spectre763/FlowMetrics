@@ -1,0 +1,9 @@
+product_id,product,category,units,net_sales,profit,revenue_rank
+6,Training shoes,Apparel,15095,1142092.5,269215.75,1
+5,Running jacket,Apparel,14907,818067.25,188421.5,2
+1,Wireless headphones,Electronics,14618,1228565.25,287737.95,1
+2,Portable charger,Electronics,15256,453566.75,106182.75,2
+4,Dumbbell set,Fitness,14510,971490.65,225679.15,1
+3,Yoga mat,Fitness,14928,368717.6,87338.8,2
+7,Camping tent,Outdoor,14633,1851488.9,107525.3,1
+8,Daypack,Outdoor,14928,620790.8,145687.0,2

@@ -1,0 +1,561 @@
+{
+  "kpi": [
+    {
+      "order_lines": 39616,
+      "commercial_orders": 22945,
+      "customers": 6294,
+      "units": 118875,
+      "gross_sales": 8784543.0,
+      "discount": 1329763.3,
+      "net_sales": 7454779.7,
+      "profit": 1417788.2,
+      "margin_pct": 19.02,
+      "avg_order_value": 324.9
+    }
+  ],
+  "fulfillment": [
+    {
+      "accepted_orders": 23968,
+      "eligible_orders": 22930,
+      "late_orders": 6030,
+      "late_pct": 26.3,
+      "excluded_orders": 1038,
+      "avg_ship_days": 2.88
+    }
+  ],
+  "monthly": [
+    {
+      "order_month": "2024-01",
+      "orders": 1898,
+      "net_sales": 615190.6,
+      "profit": 117670.5,
+      "margin_pct": 19.13,
+      "mom_pct": null,
+      "cumulative_sales": 615190.6
+    },
+    {
+      "order_month": "2024-02",
+      "orders": 1897,
+      "net_sales": 601091.85,
+      "profit": 114509.6,
+      "margin_pct": 19.05,
+      "mom_pct": -2.29,
+      "cumulative_sales": 1216282.45
+    },
+    {
+      "order_month": "2024-03",
+      "orders": 1961,
+      "net_sales": 660243.0,
+      "profit": 121635.35,
+      "margin_pct": 18.42,
+      "mom_pct": 9.84,
+      "cumulative_sales": 1876525.45
+    },
+    {
+      "order_month": "2024-04",
+      "orders": 1834,
+      "net_sales": 591498.9,
+      "profit": 115878.15,
+      "margin_pct": 19.59,
+      "mom_pct": -10.41,
+      "cumulative_sales": 2468024.35
+    },
+    {
+      "order_month": "2024-05",
+      "orders": 1998,
+      "net_sales": 663185.55,
+      "profit": 127963.65,
+      "margin_pct": 19.3,
+      "mom_pct": 12.12,
+      "cumulative_sales": 3131209.9
+    },
+    {
+      "order_month": "2024-06",
+      "orders": 1885,
+      "net_sales": 612942.55,
+      "profit": 117009.45,
+      "margin_pct": 19.09,
+      "mom_pct": -7.58,
+      "cumulative_sales": 3744152.45
+    },
+    {
+      "order_month": "2024-07",
+      "orders": 1959,
+      "net_sales": 635353.0,
+      "profit": 123170.85,
+      "margin_pct": 19.39,
+      "mom_pct": 3.66,
+      "cumulative_sales": 4379505.45
+    },
+    {
+      "order_month": "2024-08",
+      "orders": 1874,
+      "net_sales": 612970.85,
+      "profit": 114272.25,
+      "margin_pct": 18.64,
+      "mom_pct": -3.52,
+      "cumulative_sales": 4992476.3
+    },
+    {
+      "order_month": "2024-09",
+      "orders": 1916,
+      "net_sales": 615220.35,
+      "profit": 117005.55,
+      "margin_pct": 19.02,
+      "mom_pct": 0.37,
+      "cumulative_sales": 5607696.65
+    },
+    {
+      "order_month": "2024-10",
+      "orders": 1942,
+      "net_sales": 618211.2,
+      "profit": 117730.7,
+      "margin_pct": 19.04,
+      "mom_pct": 0.49,
+      "cumulative_sales": 6225907.85
+    },
+    {
+      "order_month": "2024-11",
+      "orders": 1838,
+      "net_sales": 604672.55,
+      "profit": 112374.9,
+      "margin_pct": 18.58,
+      "mom_pct": -2.19,
+      "cumulative_sales": 6830580.4
+    },
+    {
+      "order_month": "2024-12",
+      "orders": 1943,
+      "net_sales": 624199.3,
+      "profit": 118567.25,
+      "margin_pct": 19.0,
+      "mom_pct": 3.23,
+      "cumulative_sales": 7454779.7
+    }
+  ],
+  "market": [
+    {
+      "market": "USCA",
+      "orders": 4576,
+      "net_sales": 1521249.1,
+      "profit": 290616.65,
+      "margin_pct": 19.1
+    },
+    {
+      "market": "Pacific Asia",
+      "orders": 4659,
+      "net_sales": 1508222.35,
+      "profit": 288688.65,
+      "margin_pct": 19.14
+    },
+    {
+      "market": "Europe",
+      "orders": 4657,
+      "net_sales": 1499210.1,
+      "profit": 286762.4,
+      "margin_pct": 19.13
+    },
+    {
+      "market": "Africa",
+      "orders": 4539,
+      "net_sales": 1481497.25,
+      "profit": 277086.2,
+      "margin_pct": 18.7
+    },
+    {
+      "market": "LATAM",
+      "orders": 4514,
+      "net_sales": 1444600.9,
+      "profit": 274634.3,
+      "margin_pct": 19.01
+    }
+  ],
+  "shipping": [
+    {
+      "shipping_mode": "First Class",
+      "orders": 3747,
+      "late_orders": 1535,
+      "late_pct": 40.97,
+      "avg_days": 1.63,
+      "avg_days_late": 2.49
+    },
+    {
+      "shipping_mode": "Second Class",
+      "orders": 4532,
+      "late_orders": 1376,
+      "late_pct": 30.36,
+      "avg_days": 2.05,
+      "avg_days_late": 2.49
+    },
+    {
+      "shipping_mode": "Same Day",
+      "orders": 1287,
+      "late_orders": 366,
+      "late_pct": 28.44,
+      "avg_days": 0.71,
+      "avg_days_late": 2.51
+    },
+    {
+      "shipping_mode": "Standard Class",
+      "orders": 13364,
+      "late_orders": 2753,
+      "late_pct": 20.6,
+      "avg_days": 3.71,
+      "avg_days_late": 2.49
+    }
+  ],
+  "lanes": [
+    {
+      "market": "Africa",
+      "region": "North Africa",
+      "shipping_mode": "First Class",
+      "orders": 748,
+      "late_orders": 296,
+      "late_pct": 39.57,
+      "risk_rank": 1
+    },
+    {
+      "market": "Africa",
+      "region": "North Africa",
+      "shipping_mode": "Second Class",
+      "orders": 910,
+      "late_orders": 271,
+      "late_pct": 29.78,
+      "risk_rank": 2
+    },
+    {
+      "market": "Africa",
+      "region": "North Africa",
+      "shipping_mode": "Same Day",
+      "orders": 247,
+      "late_orders": 56,
+      "late_pct": 22.67,
+      "risk_rank": 3
+    },
+    {
+      "market": "Europe",
+      "region": "Western Europe",
+      "shipping_mode": "First Class",
+      "orders": 748,
+      "late_orders": 282,
+      "late_pct": 37.7,
+      "risk_rank": 1
+    },
+    {
+      "market": "Europe",
+      "region": "Western Europe",
+      "shipping_mode": "Second Class",
+      "orders": 916,
+      "late_orders": 270,
+      "late_pct": 29.48,
+      "risk_rank": 2
+    },
+    {
+      "market": "Europe",
+      "region": "Western Europe",
+      "shipping_mode": "Same Day",
+      "orders": 263,
+      "late_orders": 75,
+      "late_pct": 28.52,
+      "risk_rank": 3
+    },
+    {
+      "market": "LATAM",
+      "region": "South America",
+      "shipping_mode": "First Class",
+      "orders": 735,
+      "late_orders": 387,
+      "late_pct": 52.65,
+      "risk_rank": 1
+    },
+    {
+      "market": "LATAM",
+      "region": "South America",
+      "shipping_mode": "Second Class",
+      "orders": 907,
+      "late_orders": 371,
+      "late_pct": 40.9,
+      "risk_rank": 2
+    },
+    {
+      "market": "LATAM",
+      "region": "South America",
+      "shipping_mode": "Same Day",
+      "orders": 265,
+      "late_orders": 92,
+      "late_pct": 34.72,
+      "risk_rank": 3
+    },
+    {
+      "market": "Pacific Asia",
+      "region": "South Asia",
+      "shipping_mode": "First Class",
+      "orders": 768,
+      "late_orders": 281,
+      "late_pct": 36.59,
+      "risk_rank": 1
+    },
+    {
+      "market": "Pacific Asia",
+      "region": "South Asia",
+      "shipping_mode": "Same Day",
+      "orders": 264,
+      "late_orders": 82,
+      "late_pct": 31.06,
+      "risk_rank": 2
+    },
+    {
+      "market": "Pacific Asia",
+      "region": "South Asia",
+      "shipping_mode": "Second Class",
+      "orders": 928,
+      "late_orders": 242,
+      "late_pct": 26.08,
+      "risk_rank": 3
+    },
+    {
+      "market": "USCA",
+      "region": "US East",
+      "shipping_mode": "First Class",
+      "orders": 748,
+      "late_orders": 289,
+      "late_pct": 38.64,
+      "risk_rank": 1
+    },
+    {
+      "market": "USCA",
+      "region": "US East",
+      "shipping_mode": "Second Class",
+      "orders": 871,
+      "late_orders": 222,
+      "late_pct": 25.49,
+      "risk_rank": 2
+    },
+    {
+      "market": "USCA",
+      "region": "US East",
+      "shipping_mode": "Same Day",
+      "orders": 248,
+      "late_orders": 61,
+      "late_pct": 24.6,
+      "risk_rank": 3
+    }
+  ],
+  "category": [
+    {
+      "category": "Outdoor",
+      "lines": 9876,
+      "units": 29561,
+      "net_sales": 2472279.7,
+      "profit": 253212.3,
+      "margin_pct": 10.24,
+      "discount_pct": 15.09
+    },
+    {
+      "category": "Fitness",
+      "lines": 9760,
+      "units": 29438,
+      "net_sales": 1340208.25,
+      "profit": 313017.95,
+      "margin_pct": 23.36,
+      "discount_pct": 15.13
+    },
+    {
+      "category": "Electronics",
+      "lines": 9955,
+      "units": 29874,
+      "net_sales": 1682132.0,
+      "profit": 393920.7,
+      "margin_pct": 23.42,
+      "discount_pct": 15.09
+    },
+    {
+      "category": "Apparel",
+      "lines": 10025,
+      "units": 30002,
+      "net_sales": 1960159.75,
+      "profit": 457637.25,
+      "margin_pct": 23.35,
+      "discount_pct": 15.23
+    }
+  ],
+  "products": [
+    {
+      "product_id": 6,
+      "product": "Training shoes",
+      "category": "Apparel",
+      "units": 15095,
+      "net_sales": 1142092.5,
+      "profit": 269215.75,
+      "revenue_rank": 1
+    },
+    {
+      "product_id": 5,
+      "product": "Running jacket",
+      "category": "Apparel",
+      "units": 14907,
+      "net_sales": 818067.25,
+      "profit": 188421.5,
+      "revenue_rank": 2
+    },
+    {
+      "product_id": 1,
+      "product": "Wireless headphones",
+      "category": "Electronics",
+      "units": 14618,
+      "net_sales": 1228565.25,
+      "profit": 287737.95,
+      "revenue_rank": 1
+    },
+    {
+      "product_id": 2,
+      "product": "Portable charger",
+      "category": "Electronics",
+      "units": 15256,
+      "net_sales": 453566.75,
+      "profit": 106182.75,
+      "revenue_rank": 2
+    },
+    {
+      "product_id": 4,
+      "product": "Dumbbell set",
+      "category": "Fitness",
+      "units": 14510,
+      "net_sales": 971490.65,
+      "profit": 225679.15,
+      "revenue_rank": 1
+    },
+    {
+      "product_id": 3,
+      "product": "Yoga mat",
+      "category": "Fitness",
+      "units": 14928,
+      "net_sales": 368717.6,
+      "profit": 87338.8,
+      "revenue_rank": 2
+    },
+    {
+      "product_id": 7,
+      "product": "Camping tent",
+      "category": "Outdoor",
+      "units": 14633,
+      "net_sales": 1851488.9,
+      "profit": 107525.3,
+      "revenue_rank": 1
+    },
+    {
+      "product_id": 8,
+      "product": "Daypack",
+      "category": "Outdoor",
+      "units": 14928,
+      "net_sales": 620790.8,
+      "profit": 145687.0,
+      "revenue_rank": 2
+    }
+  ],
+  "segment": [
+    {
+      "segment": "Consumer",
+      "customers": 5450,
+      "orders": 11915,
+      "net_sales": 3856450.3,
+      "profit": 739381.5,
+      "avg_order_value": 323.66
+    },
+    {
+      "segment": "Corporate",
+      "customers": 4413,
+      "orders": 7357,
+      "net_sales": 2383270.1,
+      "profit": 447959.2,
+      "avg_order_value": 323.95
+    },
+    {
+      "segment": "Home Office",
+      "customers": 2821,
+      "orders": 3673,
+      "net_sales": 1215059.3,
+      "profit": 230447.5,
+      "avg_order_value": 330.81
+    }
+  ],
+  "discount": [
+    {
+      "discount_band": "0%",
+      "lines": 6528,
+      "net_sales": 1444914.0,
+      "profit": 452075.35,
+      "margin_pct": 31.29
+    },
+    {
+      "discount_band": "0-10%",
+      "lines": 13168,
+      "net_sales": 2690011.05,
+      "profit": 688696.75,
+      "margin_pct": 25.6
+    },
+    {
+      "discount_band": "10-20%",
+      "lines": 6557,
+      "net_sales": 1242894.65,
+      "profit": 239114.85,
+      "margin_pct": 19.24
+    },
+    {
+      "discount_band": ">20%",
+      "lines": 13363,
+      "net_sales": 2076960.0,
+      "profit": 37901.25,
+      "margin_pct": 1.82
+    }
+  ],
+  "exceptions": [
+    {
+      "exception_type": "Negative margin",
+      "lines": 4680,
+      "recorded_net": 862541.9,
+      "recorded_profit": -86909.05
+    },
+    {
+      "exception_type": "Sales reconciliation mismatch",
+      "lines": 0,
+      "recorded_net": null,
+      "recorded_profit": null
+    },
+    {
+      "exception_type": "Canceled or suspected fraud",
+      "lines": 1777,
+      "recorded_net": 333198.85,
+      "recorded_profit": 63057.75
+    }
+  ],
+  "risk": [
+    {
+      "test_orders": 5719,
+      "brier": 0.18612437257481088,
+      "global_brier": 0.19448762078961612,
+      "accuracy": 0.7389403741912922,
+      "training_orders": 17211,
+      "test_start": "2024-10",
+      "global_delay_probability": 0.26250653651734357
+    }
+  ],
+  "audit": [
+    {
+      "source": "Synthetic demonstration dataset (not DataCo)",
+      "engine": "Python / SQLite reference preview \u2014 Spark execution not verified",
+      "received": 41543,
+      "accepted": 41393,
+      "rejected": 30,
+      "duplicate_review": 120,
+      "accepted_orders": 23968,
+      "amount_mismatches": 0,
+      "record_reconciled": true,
+      "order_amount_reconciled": true,
+      "market_amount_reconciled": true,
+      "partial_orders": 16,
+      "conflicting_orders": 0,
+      "missing_shipping_orders": 0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+test_artifacts (test_preview.PreviewTests.test_artifacts) ... ok
+test_count_reconciliation (test_preview.PreviewTests.test_count_reconciliation) ... ok
+test_eligible_denominator (test_preview.PreviewTests.test_eligible_denominator) ... ok
+test_financial (test_preview.PreviewTests.test_financial) ... ok
+test_header (test_preview.PreviewTests.test_header) ... ok
+test_quarantine (test_preview.PreviewTests.test_quarantine) ... ok
+test_repeatable (test_preview.PreviewTests.test_repeatable) ... ok
+test_risk_temporal (test_preview.PreviewTests.test_risk_temporal) ... ok
+test_reference_parity (test_spark.SparkTests.test_reference_parity) ... skipped 'Requires installed PySpark + Java; opt in with RUN_SPARK_TESTS=1'
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.083s
+
+OK (skipped=1)
